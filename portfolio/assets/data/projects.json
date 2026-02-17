@@ -1,0 +1,44 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "Custom Repair Tracking System",
+      "description": "A Python-based application for tracking repair jobs, customer information, and inventory. Features automated status updates and reporting dashboard.",
+      "category": "python",
+      "tech": ["Python", "SQLite", "Tkinter"],
+      "image": "Project Image",
+      "github": "https://github.com/rahulpun/repair-tracker",
+      "demo": null
+    },
+    {
+      "id": 2,
+      "title": "Inventory Management Dashboard",
+      "description": "Web-based dashboard for real-time inventory tracking, order management, and supplier coordination. Responsive design for mobile and desktop use.",
+      "category": "web",
+      "tech": ["HTML5", "CSS3", "JavaScript", "Chart.js"],
+      "image": "Dashboard Preview",
+      "github": "https://github.com/rahulpun/inventory-dashboard",
+      "demo": "https://rahulpun.github.io/inventory-dashboard"
+    },
+    {
+      "id": 3,
+      "title": "Diagnostic Automation Scripts",
+      "description": "Collection of Python scripts for automated device diagnostics, including battery health checks, storage analysis, and system performance testing.",
+      "category": "automation",
+      "tech": ["Python", "Bash", "ADB"],
+      "image": "Script Interface",
+      "github": "https://github.com/rahulpun/diagnostic-scripts",
+      "demo": null
+    },
+    {
+      "id": 4,
+      "title": "Personal Portfolio Website",
+      "description": "This website - a responsive, accessible portfolio built with semantic HTML5, modern CSS, and vanilla JavaScript. Features dynamic content loading and form validation.",
+      "category": "web",
+      "tech": ["HTML5", "CSS3", "JavaScript", "GitHub Pages"],
+      "image": "Website Preview",
+      "github": "https://github.com/rahulpun/portfolio",
+      "demo": "https://rahulpun.github.io"
+    }
+  ]
+}
